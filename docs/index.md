@@ -1,123 +1,67 @@
-
-# Lisha D.
-
-## Senior Technical Writer | Content Engineering | Docs-as-Code
-
-*Bridging technical complexity, product knowledge and user experience.*
-
+---
+hide:
+  - navigation
+  - toc
 ---
 
-## Professional Overview
+<div class="atlas-hero" markdown>
+<p class="atlas-kicker">Lisha D · Bengaluru, India · Senior Technical Writer</p>
 
-I am a technical documentation professional with over 8 years
-of experience across enterprise SaaS, fintech, digital banking,
-semiconductor and software engineering.
+# From system behavior to usable knowledge.
 
-I transform complex technical information into structured,
-accessible and scalable documentation that supports product
-adoption, developer enablement and customer experience.
+<p class="atlas-tagline">Documentation is the place where engineering intent meets the decisions people need to make.</p>
 
-My professional interests extend to content engineering,
-AI-driven documentation, product strategy and knowledge management.
+I work at that intersection across enterprise SaaS, financial messaging, digital banking fraud prevention, and semiconductor software. This atlas shows the work, the decisions behind it, and an original technical lab you can examine yourself.
 
-## Core Areas of Expertise
-
-<div class="grid cards" markdown>
-
-- :material-file-document-outline: **Technical Documentation**
-
-    ---
-
-    Product documentation, developer guides, API documentation,
-    technical specifications and user assistance.
-
-- :material-source-branch: **Docs-as-Code**
-
-    ---
-
-    Git, GitHub, Markdown, structured authoring,
-    version control and automated publishing.
-
-- :material-robot-outline: **AI & Content Engineering**
-
-    ---
-
-    AI-assisted authoring, prompt engineering,
-    content automation and documentation quality.
-
-- :material-sitemap: **Information Architecture**
-
-    ---
-
-    DITA XML, content reuse, taxonomy, metadata
-    and scalable documentation ecosystems.
-
-- :material-bank-outline: **Domain Expertise**
-
-    ---
-
-    Enterprise SaaS, fintech, digital banking,
-    fraud prevention and semiconductor technology.
-
-- :material-clipboard-list-outline: **Product Thinking**
-
-    ---
-
-    Product workflows, requirements analysis,
-    customer journeys and product usability.
-
+[Explore the Open Lab](documentation-samples/index.md){ .md-button .md-button--primary }
+[View my resume](resume.md){ .md-button }
 </div>
 
-## Professional Journey
+## Choose a path through the work
 
-| Organization | Domain |
-| --- | --- |
-| Outseer | Digital banking and fraud prevention |
-| ServiceNow | Enterprise SaaS |
-| Bottomline Technologies | Fintech and financial messaging |
-| Intel | Semiconductor and software engineering |
-| Capgemini | Technology and software services |
+<div class="atlas-routes" markdown>
+<div class="atlas-route" markdown>
+### Professional experience
 
-## Portfolio Highlights
+See the delivery context, collaboration, product scope and documentation contributions from my professional roles.
 
-<div class="grid cards" markdown>
+[Explore fieldwork](professional-experience/index.md)
+</div>
+<div class="atlas-route" markdown>
+### I want to see technical depth
 
-- :material-briefcase-outline: **Professional Experience**
+Trace the same fictional review event through an API contract, a quickstart, an architecture note and an operating procedure.
 
-    Explore my career journey and contributions.
+[Enter the Rillframe lab](documentation-samples/index.md)
+</div>
+<div class="atlas-route" markdown>
+### I care about documentation at scale
 
-- :material-code-braces: **Documentation Samples**
+Examine my approach to structured authoring, versioned workflows, review gates and AI-assisted content quality.
 
-    Explore technical writing and developer documentation.
+[Explore methods](docs-as-code/index.md)
+</div>
+<div class="atlas-route" markdown>
+### I want to understand product judgment
 
-- :material-chart-line: **Case Studies**
+Follow a user problem from requirements to acceptance checks, then compare the proposed behavior with the documented interface.
 
-    Discover challenges, solutions and measurable outcomes.
-
-- :material-cog-outline: **Tools & Technologies**
-
-    Explore my technical capabilities and authoring workflows.
-
+[Explore product design](product-management/index.md)
+</div>
 </div>
 
-## About This Portfolio
+## Scope of experience
 
-This portfolio is built using a Docs-as-Code methodology
-to demonstrate practical experience with:
+<div class="atlas-scope" markdown>
+<div markdown>**8+ years**<small>Technical communication</small></div>
+<div markdown>**19**<small>Products and product streams across five organizations</small></div>
+<div markdown>**15**<small>Products and product streams with end-to-end documentation at Intel, Bottomline and ServiceNow</small></div>
+</div>
 
-- Git-based version control
-- Markdown authoring
-- Documentation architecture
-- MkDocs and Material for MkDocs
-- Automated documentation publishing
+[View the complete product breakdown](professional-experience/index.md)
 
-!!! info "Portfolio development"
-    This portfolio is under active development.
-    Additional professional experience, documentation samples
-    and case studies will be added progressively.
+## How to read the evidence
 
----
+Professional fieldwork describes my contributions without disclosing internal artifacts. The Open Lab is a fictional, independently authored simulation, not software or documentation from any former employer. Methods pages describe approaches and proposals, rather than claiming every practice was deployed at an employer.
 
-## Connect with Me
-
-[:fontawesome-brands-github: GitHub](https://github.com/LillyLisha){ .md-button .md-button--primary }
+[About me](about.md) · [Case studies](case-studies/index.md) · [Connect](contact.md)

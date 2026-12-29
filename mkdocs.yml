@@ -1,47 +1,36 @@
-
-site_name: Lisha D. | Professional Portfolio
-site_author: Lisha D.
-site_description: Technical Writing, Content Engineering and Docs-as-Code Portfolio
+site_name: Lisha D | Workprint Atlas
+site_description: Technical writing, documentation systems and product thinking by Lisha D
+site_author: Lisha D
 site_url: https://lillylisha.github.io/LishaD.github.io/
-
 repo_name: LillyLisha/LishaD.github.io
 repo_url: https://github.com/LillyLisha/LishaD.github.io
 
 theme:
   name: material
   language: en
-
-  font:
-    text: Roboto
-    code: Roboto Mono
-
-  icon:
-    logo: material/book-open-page-variant
-
+  font: false
   palette:
     - scheme: default
-      primary: indigo
-      accent: teal
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-night
         name: Switch to dark mode
-
     - scheme: slate
-      primary: indigo
-      accent: teal
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
-
   features:
     - navigation.tabs
     - navigation.sections
     - navigation.top
     - navigation.footer
-    - navigation.tracking
-    - search.suggest
     - search.highlight
     - content.code.copy
+  icon:
+    logo: material/compass-outline
 
 plugins:
   - search
@@ -56,69 +45,59 @@ markdown_extensions:
   - pymdownx.highlight
   - pymdownx.superfences
   - pymdownx.details
-  - pymdownx.tabbed:
-      alternate_style: true
-  - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
-
-nav:
-  - Home: index.md
-  - About Me: about.md
-
-  - Professional Experience:
-      - Overview: professional-experience/index.md
-      - Outseer: professional-experience/outseer.md
-      - ServiceNow: professional-experience/servicenow.md
-      - Bottomline Technologies: professional-experience/bottomline.md
-      - Intel: professional-experience/intel.md
-      - Capgemini: professional-experience/capgemini.md
-
-  - Documentation Samples:
-      - Overview: documentation-samples/index.md
-      - API Documentation: documentation-samples/api-documentation.md
-      - Developer Guide: documentation-samples/developer-guide.md
-      - User Guide: documentation-samples/user-guide.md
-      - Release Notes: documentation-samples/release-notes.md
-      - Architecture Documentation: documentation-samples/architecture-documentation.md
-      - SOPs: documentation-samples/sop.md
-
-  - Domain Expertise:
-      - Overview: domain-expertise/index.md
-      - Fintech: domain-expertise/fintech.md
-      - Enterprise SaaS: domain-expertise/enterprise-saas.md
-      - Cybersecurity: domain-expertise/cybersecurity.md
-      - Semiconductor: domain-expertise/semiconductor.md
-      - Cloud: domain-expertise/cloud.md
-
-  - Docs-as-Code:
-      - Overview: docs-as-code/index.md
-      - Git Workflow: docs-as-code/git-workflow.md
-      - CI/CD: docs-as-code/ci-cd.md
-      - Structured Authoring: docs-as-code/structured-authoring.md
-
-  - AI and Content Engineering:
-      - Overview: ai-content-engineering/index.md
-      - AI-Assisted Authoring: ai-content-engineering/ai-authoring.md
-      - Content Automation: ai-content-engineering/content-automation.md
-
-  - Case Studies: case-studies/index.md
-
-  - Product Management:
-      - Overview: product-management/index.md
-      - PRDs: product-management/prd.md
-      - User Stories: product-management/user-stories.md
-      - Customer Journeys: product-management/customer-journeys.md
-
-  - Education: education/index.md
-  - Resume: resume.md
-  - Contact: contact.md
-
+extra_css:
+  - stylesheets/atlas.css
 
 extra:
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/LillyLisha
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/lisha-d-832ba0248/
 
-copyright: Copyright &copy; Lisha D.
+nav:
+  - Start: index.md
+  - Fieldwork:
+      - Experience: professional-experience/index.md
+      - Outseer: professional-experience/outseer.md
+      - ServiceNow: professional-experience/servicenow.md
+      - Bottomline: professional-experience/bottomline.md
+      - Intel: professional-experience/intel.md
+      - Capgemini: professional-experience/capgemini.md
+      - Case studies: case-studies/index.md
+      - Domains:
+          - Overview: domain-expertise/index.md
+          - Fintech: domain-expertise/fintech.md
+          - Enterprise SaaS: domain-expertise/enterprise-saas.md
+          - Cybersecurity: domain-expertise/cybersecurity.md
+          - Semiconductor: domain-expertise/semiconductor.md
+          - Cloud: domain-expertise/cloud.md
+  - Open Lab:
+      - Rillframe: documentation-samples/index.md
+      - API reference: documentation-samples/api-documentation.md
+      - Developer quickstart: documentation-samples/developer-guide.md
+      - User workflow: documentation-samples/user-guide.md
+      - Release notes: documentation-samples/release-notes.md
+      - Architecture: documentation-samples/architecture-documentation.md
+      - Operating procedure: documentation-samples/sop.md
+      - Product design:
+          - Overview: product-management/index.md
+          - Requirements: product-management/prd.md
+          - User stories: product-management/user-stories.md
+          - Journey map: product-management/customer-journeys.md
+  - Methods:
+      - Docs-as-Code: docs-as-code/index.md
+      - Git workflow: docs-as-code/git-workflow.md
+      - Build and release: docs-as-code/ci-cd.md
+      - Structured authoring: docs-as-code/structured-authoring.md
+      - AI & Content Engineering: ai-content-engineering/index.md
+      - AI-assisted authoring: ai-content-engineering/ai-authoring.md
+      - Quality automation: ai-content-engineering/content-automation.md
+  - Profile:
+      - About: about.md
+      - Education: education/index.md
+      - Resume: resume.md
+      - Contact: contact.md
+
+copyright: Copyright &copy; Lisha D
