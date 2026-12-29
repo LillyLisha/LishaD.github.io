@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Python virtual environment
+.venv/
+
+# MkDocs generated website
+site/
+
+# Python cache
+__pycache__/
+*.pyc
