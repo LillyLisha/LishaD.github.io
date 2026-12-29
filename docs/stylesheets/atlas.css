@@ -1,0 +1,41 @@
+/* Workprint Atlas: quietly archival, built for technical reading. */
+:root { --atlas-serif: Georgia, 'Times New Roman', serif; --atlas-sans: 'Segoe UI', system-ui, sans-serif; }
+[data-md-color-scheme="default"] { --md-default-bg-color:#f7f5ee; --md-default-fg-color:#192b2b; --md-default-fg-color--light:#49605d; --md-default-fg-color--lighter:#687a76; --md-primary-fg-color:#153e3b; --md-primary-fg-color--light:#276762; --md-primary-fg-color--dark:#102b29; --md-accent-fg-color:#8b5513; --md-typeset-a-color:#20605b; --atlas-card:#fffdf7; --atlas-line:#d5ded6; --atlas-muted:#4c625e; --atlas-mark:#a76625; --atlas-hero:#e8eee4; }
+[data-md-color-scheme="slate"] { --md-default-bg-color:#192a2b; --md-default-fg-color:#f2f2e8; --md-default-fg-color--light:#b9cbc4; --md-default-fg-color--lighter:#a3b5af; --md-primary-fg-color:#102d2d; --md-primary-fg-color--light:#2a635d; --md-primary-fg-color--dark:#0a2021; --md-accent-fg-color:#efbf76; --md-typeset-a-color:#8ed5c5; --atlas-card:#213536; --atlas-line:#3c5351; --atlas-muted:#b9cbc4; --atlas-mark:#edbd76; --atlas-hero:#213e3c; }
+body { font-family:var(--atlas-sans); }
+.md-header { box-shadow:none; border-bottom:1px solid #ffffff20; }
+.md-tabs { letter-spacing:.015em; }
+.md-grid { max-width:77rem; }
+.md-typeset { font-size:.82rem; line-height:1.72; }
+.md-typeset h1,.md-typeset h2 { font-family:var(--atlas-serif); font-weight:500; letter-spacing:-.035em; }
+.md-typeset h1 { color:var(--md-default-fg-color); font-size:2.45em; }
+.md-typeset h2 { color:var(--md-default-fg-color); font-size:1.66em; margin-top:1.55em; }
+.md-typeset h3 { font-weight:650; }
+.md-typeset a:focus-visible, .md-typeset button:focus-visible { outline:3px solid var(--md-accent-fg-color); outline-offset:3px; }
+.md-typeset .atlas-hero { background:var(--atlas-hero); border:1px solid var(--atlas-line); border-radius:1rem; padding:clamp(1rem,4vw,2.4rem); margin:.4rem 0 1.65rem; }
+.md-typeset .atlas-hero h1 { font-size:clamp(2rem,5vw,3.4rem); line-height:1.05; margin:.35em 0; }
+.md-typeset .atlas-hero p { max-width:43em; }
+.md-typeset .atlas-kicker { font-size:.69rem; font-weight:650; letter-spacing:.11em; text-transform:uppercase; color:var(--atlas-muted); }
+.md-typeset .atlas-tagline { font-size:1.1rem; line-height:1.45; }
+.md-typeset .atlas-hero .md-button { margin:.4rem .4rem .1rem 0; border-radius:2rem; padding:.45em 1.15em; color:var(--md-default-fg-color); border-color:var(--atlas-muted); }
+.md-typeset .atlas-hero .md-button--primary { background:var(--md-primary-fg-color); color:white; border-color:var(--md-primary-fg-color); }
+.md-typeset .atlas-hero .md-button:hover { background:var(--md-accent-fg-color); border-color:var(--md-accent-fg-color); color:var(--md-default-bg-color); }
+.md-typeset .atlas-routes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:1rem 0 2rem; }
+.md-typeset .atlas-route { border:1px solid var(--atlas-line); background:var(--atlas-card); border-top:3px solid var(--atlas-mark); padding:1.1rem; border-radius:.7rem; }
+.md-typeset .atlas-route h3 { margin:0 0 .4rem; font-size:1.1rem; }
+.md-typeset .atlas-route p { margin:.4rem 0; }
+.md-typeset .atlas-route a { font-weight:650; }
+.md-typeset .atlas-scope { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border:1px solid var(--atlas-line); border-radius:.7rem; background:var(--atlas-card); }
+.md-typeset .atlas-scope > div { padding:.85rem; border-right:1px solid var(--atlas-line); }
+.md-typeset .atlas-scope > div:last-child { border-right:0; }
+.md-typeset .atlas-scope strong { display:block; font-size:1.65rem; font-family:var(--atlas-serif); color:var(--md-default-fg-color); }
+.md-typeset .atlas-scope small { display:block; color:var(--atlas-muted); font-size:.68rem; }
+.md-typeset .atlas-label { color:var(--atlas-muted); font-size:.72rem; border-left:3px solid var(--atlas-mark); padding-left:.8rem; }
+.md-typeset table:not([class]) { border-color:var(--atlas-line); background:var(--atlas-card); }
+.md-typeset table:not([class]) th { background:var(--atlas-hero); }
+.md-typeset .admonition,.md-typeset details { border-radius:.6rem; }
+@media (max-width:600px) { .md-typeset .atlas-routes { grid-template-columns:1fr; } .md-typeset .atlas-scope { grid-template-columns:1fr; } .md-typeset .atlas-scope > div { border-right:none; border-bottom:1px solid var(--atlas-line); } .md-typeset .atlas-scope > div:last-child { border-bottom:none; } }
+
+/* Keep the search input and caret visible without Material's overlapping suggestion layer. */
+.md-search__input { font-family:var(--atlas-sans); }
+.md-search__suggest { display:none !important; }

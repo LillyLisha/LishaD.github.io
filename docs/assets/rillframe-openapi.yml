@@ -1,0 +1,125 @@
+openapi: 3.1.0
+info:
+  title: Rillframe Observation Lab
+  version: 1.0.0
+  description: Fictional local-only API for a technical-writing portfolio. No real transaction data.
+servers:
+  - url: http://127.0.0.1:8765
+paths:
+  /v1/observations:
+    post:
+      operationId: createObservation
+      summary: Create a synthetic observation
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ObservationInput'
+            example:
+              observation_id: obs_001
+              source: sandbox
+              signal: attention
+      responses:
+        '201':
+          description: New observation
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Observation'
+        '200':
+          description: Existing identical observation
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Observation'
+        '400':
+          description: Invalid JSON or input
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '409':
+          description: Duplicate ID with changed input
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '413':
+          description: Body exceeds 4096 bytes
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/observations/{observation_id}:
+    get:
+      operationId: getObservation
+      summary: Retrieve a saved observation
+      parameters:
+        - name: observation_id
+          in: path
+          required: true
+          schema:
+            type: string
+            pattern: '^obs_[A-Za-z0-9_-]{1,40}$'
+      responses:
+        '200':
+          description: Saved observation
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Observation'
+        '404':
+          description: Record does not exist
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+components:
+  schemas:
+    ObservationInput:
+      type: object
+      additionalProperties: false
+      required: [observation_id, source, signal]
+      properties:
+        observation_id:
+          type: string
+          pattern: '^obs_[A-Za-z0-9_-]{1,40}$'
+        source:
+          type: string
+          enum: [sandbox]
+        signal:
+          type: string
+          enum: [routine, attention]
+    Observation:
+      type: object
+      additionalProperties: false
+      required: [observation_id, source, signal, state]
+      properties:
+        observation_id:
+          type: string
+          pattern: '^obs_[A-Za-z0-9_-]{1,40}$'
+        source:
+          type: string
+          enum: [sandbox]
+        signal:
+          type: string
+          enum: [routine, attention]
+        state:
+          type: string
+          enum: [recorded, review_required]
+    Error:
+      type: object
+      additionalProperties: false
+      required: [error]
+      properties:
+        error:
+          type: object
+          additionalProperties: false
+          required: [code, message]
+          properties:
+            code:
+              type: string
+              enum: [invalid_json, invalid_input, not_found, conflict, payload_too_large]
+            message:
+              type: string
